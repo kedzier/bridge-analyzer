@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Po Makale · Analizy meczów brydżowych</title>
+<meta name="description" content="Mecze Po Makale w Poznańskiej Lidze Brydżowej. Wyniki na obu stołach, oceny zagrań i analiza rozdań lewa po lewie.">
+<style>
+*{box-sizing:border-box}
+:root{color:#153c34;background:#f7f5ec;font:16px/1.5 system-ui,sans-serif;--muted:#516860;--line:#c8d0c4;--green:#123e34}
+body,h1,h2,h3,p{margin:0}
+main,.hero,footer{width:min(1020px,90%);margin:auto}
+header{background:var(--green);color:#fffcef;overflow:hidden}
+.hero{display:flex;align-items:center;justify-content:space-between;position:relative;padding:52px 0}
+.league{color:#c3dfcc;letter-spacing:.13em;text-transform:uppercase;font-size:.78rem;font-weight:650}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.1;letter-spacing:-.04em}
+h1{font-size:clamp(3.2rem,8vw,6.8rem);font-weight:normal;margin:14px 0}
+.hero p:last-child{color:#e0eae0;font-size:1.06rem}
+.hand{font:1.65rem/.95 Georgia,serif;position:absolute;right:5%;bottom:-1.5em;width:6em;height:8.6em}
+.hand b{position:absolute;inset:0;border:1px solid #d5d4c7;border-radius:.37em;background:#fffdf3;color:#123e34;transform-origin:50% 115%;padding:.32em;box-shadow:-3px 4px 12px #03241d36;font-weight:normal}
+.hand b:first-child{transform:rotate(-30deg)}
+.hand b:nth-child(2){transform:rotate(-13deg);color:#af3432}
+.hand b:nth-child(3){transform:rotate(4deg);color:#af3432}
+.hand b:last-child{transform:rotate(21deg)}
+.hand b:last-child:after{content:"♠";position:absolute;inset:0;display:grid;place-items:center;font-size:4em}
+.heading,footer{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.heading{padding:42px 0 20px;border-bottom:2px solid var(--green)}
+h2{font-size:2.1rem}
+.heading p,footer,.meta,.when span,.score span{font-size:.91rem;color:var(--muted)}
+article{display:grid;grid-template-columns:16% 1fr auto 44px;gap:20px;align-items:center;border-bottom:1px solid var(--line);position:relative;padding:25px 0}
+article:hover,article:focus-within{background:#edf0e5}
+a{color:inherit;text-underline-offset:4px}
+h3{font-size:clamp(1.65rem,3vw,2rem)}
+h3 a{text-decoration:none}
+h3 a:after{content:"";position:absolute;inset:0}
+.when,.score{display:grid;gap:3px;font-variant-numeric:tabular-nums}
+time,.dds{font-weight:650}
+.meta{margin-top:6px;display:flex;flex-wrap:wrap;gap:0 14px}
+.dds{position:relative;color:#136344;z-index:1;padding:10px 0;margin:-10px 0}
+.score{text-align:right}
+strong{font-size:1.5rem;line-height:1.25}
+small{font-size:.78rem}
+.arrow{border:1px solid #aec1b3;border-radius:50%;display:grid;place-items:center;width:42px;height:42px;font-size:1.35rem}
+article:hover .arrow,article:focus-within .arrow{color:white;background:var(--green)}
+footer{padding:25px 0 38px}
+@media(max-width:850px){.hand{font-size:2.55vw}.hero{padding:36px 0}.hero p:last-child{max-width:62%}.league{max-width:60%}}
+@media(max-width:680px){
+.hero{padding:26px 0}.league{font-size:.66rem;max-width:61%}.hero p:last-child{font-size:.92rem}
+.hand{font-size:3.2vw;right:6%;bottom:1.4em}
+h1{font-size:11.2vw;margin:10px 0}
+.heading{padding:24px 0 13px;gap:6px}h2{font-size:1.78rem}
+article{grid-template-columns:1fr auto;gap:8px 6px;padding:18px 0;align-items:start}
+.when{grid-column:1/-1;display:flex;gap:10px;font-size:.83rem}
+.when span,.score span,.meta,.heading p,footer{font-size:.8rem}
+.arrow{display:none}strong{font-size:1.15rem}small{font-size:.68rem}
+h3{font-size:clamp(1.2rem,5.5vw,1.55rem)}h3 a{text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:#8fa89a}
+.meta{margin-top:9px;display:block}.dds{display:block;width:max-content;margin:-4px 0 -7px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="hero">
+    <div><p class="league">Poznańska Liga Brydżowa · 2026/27</p>
+    <h1>Po Makale</h1>
+    <p>Analizy meczów i rozdań z obu stołów</p></div>
+    <div class="hand" aria-hidden="true"><b>A<br>♣</b><b>A<br>♦</b><b>A<br>♥</b><b>A<br>♠</b></div>
+  </div>
+</header>
+<main>
+  <div class="heading"><h2>Mecze</h2><p>Wynik Po Makale podajemy jako pierwszy.</p></div>
+    <article>
+      <div class="when"><time datetime="2026-12-11">11.12.2026</time><span>Kolejka 5</span></div>
+      <div class="opponent"><h3><a href="2026-12-11-match-po-makale-kopernik-poznan/">Kopernik Poznań</a></h3><div class="meta">Komentarze i analizator DDS</div></div>
+      <div class="score"><strong>46 : 36 <small>IMP</small></strong><span>12,33 : 7,67 VP</span></div>
+      <div class="arrow" aria-hidden="true">→</div>
+    </article>
+    <article>
+      <div class="when"><time datetime="2026-12-04">04.12.2026</time><span>Kolejka 4</span></div>
+      <div class="opponent"><h3><a href="2026-12-04-match-po-makale-jakkolwiek/">Jakkolwiek</a></h3><div class="meta">Komentarze i tabele DD<a class="dds" href="2026-12-04-match-po-makale-jakkolwiek/analizator/">Analizator DDS ↗</a></div></div>
+      <div class="score"><strong>79 : 45 <small>IMP</small></strong><span>16,38 : 3,62 VP</span></div>
+      <div class="arrow" aria-hidden="true">→</div>
+    </article>
+    <article>
+      <div class="when"><time datetime="2026-11-27">27.11.2026</time><span>Kolejka 3</span></div>
+      <div class="opponent"><h3><a href="2026-11-27-match-po-makale-impasik/">Impasik</a></h3><div class="meta">Komentarze i tabele DD</div></div>
+      <div class="score"><strong>54 : 70 <small>IMP</small></strong><span>6,47 : 13,53 VP</span></div>
+      <div class="arrow" aria-hidden="true">→</div>
+    </article>
+</main>
+<footer><span>3 mecze · 72 rozdania</span><a href="https://brydz.pl/wyniki/261023PLB/">Wyniki ligi ↗</a></footer>
+</body>
+</html>
